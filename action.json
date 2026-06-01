@@ -1,0 +1,18 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "HiMem",
+  "name_for_model": "himem",
+  "description_for_human": "Persistent AI memory - load and save project context across any AI session.",
+  "description_for_model": "HiMem gives you persistent memory across sessions. Call load_context at the start of every conversation to restore project state. Call save_context to persist important decisions, progress, and open threads. Use search to find past conversations semantically.",
+  "auth": {
+    "type": "user_http",
+    "authorization_type": "bearer"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://chatgpt.himem.ai/openapi.json"
+  },
+  "logo_url": "https://himem.ai/images/icon-192.png",
+  "contact_email": "support@himem.ai",
+  "legal_info_url": "https://himem.ai/legal"
+}
